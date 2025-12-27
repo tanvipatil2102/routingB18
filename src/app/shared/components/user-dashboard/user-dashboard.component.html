@@ -1,0 +1,25 @@
+<div class="row">
+    <div class="col-md-5 offset-md-1">
+        <mat-card *ngFor="let user of usersArr" class="mb-3"
+        [ngClass]="{
+            'bgColor-info' : user.active,
+            'bgColor-danger' : !user.active
+        }"
+        >
+            <mat-card-title>{{user.userName}}</mat-card-title>
+            <div class="d-flex justify-content-between align-items-center">
+                <mat-card-subtitle class="text-black">
+                    {{user.userRole}}
+                </mat-card-subtitle>
+                
+                <button mat-raised-button color="primary" [routerLink]="user.userId">View More</button>
+                
+            </div>
+        </mat-card>
+    </div>
+    <div class="col-md-3 offset-md-2">
+        <button mat-raised-button color="accent" routerLink="addUser">Add user</button>
+    </div>
+</div>
+
+

@@ -1,0 +1,19 @@
+mat-card{
+    background: linear-gradient(to bottom, #d1ecf1, #f8d7da, #fff3cd);
+    border: 1px solid #b8daff;
+    background-size: 500%;
+
+    mat-card-title{
+        color: #000;
+    }
+}
+
+img{
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+p{
+    color: #1d1c1c;
+}
+

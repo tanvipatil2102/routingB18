@@ -1,0 +1,15 @@
+<div class="row">
+        <form #postForm="ngForm" class="p-4" (ngSubmit)="onPostFormSubmit(postForm)">
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" class="form-control" ngModel #title="ngModel" name="title" id="title">
+            </div>
+            <div class="form-group">
+                <label for="content">Content</label>
+                <input type="text" class="form-control" ngModel #content="ngModel" name="content" id="content">
+            </div>
+            <div class="text-right">
+                <button mat-raised-button color="primary">Add Post</button>
+            </div>
+        </form>
+</div>

@@ -1,0 +1,17 @@
+
+.cardTitle{
+    font-size: 40px;
+    font-weight: bold;
+    color: transparent;
+    font-style: italic;
+    background: linear-gradient(to right, #fc72ff, #8f68ff, #487bff, #8f68ff, #fc72ff);
+    background-size: 300%;
+    background-clip: text;
+    animation: animate-gradient 2s linear infinite;
+}
+
+@keyframes animate-gradient  {
+    to{
+        background-position: 200%;
+    }
+}

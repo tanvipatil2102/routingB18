@@ -1,0 +1,19 @@
+<div class="row">
+    <div class="col-md-2 offset-md-5">
+        <div class="d-flex">
+            <h2 class="mt-1">Add Post</h2>
+            <button mat-mini-fab color="accent" class="ml-2" (click)="dialogOpenClick()">
+                <mat-icon> add </mat-icon>
+            </button>
+        </div>
+    </div>
+</div>
+<hr>
+
+
+<div class="row">
+    <app-post-cards *ngFor="let post of postArr" [getPostObj]="post"></app-post-cards>
+</div>
+    
+
+

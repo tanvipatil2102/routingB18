@@ -1,0 +1,61 @@
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <mat-card>
+            <mat-card-title class="mb-4">
+                {{isInEditMode ? 'Update User' : 'Add User'}}
+            </mat-card-title>
+
+            <form #userForm="ngForm" (ngSubmit)="onUserFormSubmit(userForm)">
+                <mat-form-field appearance="fill" class="ml-4">
+                    <mat-label>User Name</mat-label>
+                    <input type="text" matInput ngModel id="userName" name="userName" required>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-3">
+                    <mat-label>User Role</mat-label>
+                    <mat-select ngModel id="userRole" name="userRole" required>
+                        <mat-option value="Admin">Admin</mat-option>
+                        <mat-option value="User">User</mat-option>
+                        <mat-option value="Manager">Manager</mat-option>
+                    </mat-select>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-3">
+                    <mat-label>Email</mat-label>
+                    <input type="text" matInput ngModel id="email" name="email" required>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-4">
+                    <mat-label>Contact</mat-label>
+                    <input type="text" matInput ngModel id="contact" name="contact" required>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-3">
+                    <mat-label>Description</mat-label>
+                    <textarea matInput ngModel id="description" name="description" required></textarea>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-3">
+                    <mat-label>Image Url</mat-label>
+                    <input type="text" matInput ngModel name="image" id="image" required>
+                </mat-form-field>
+
+                <mat-form-field appearance="fill" class="ml-4">
+                    <mat-label>Is Active?</mat-label>
+                    <mat-select ngModel name="active" id="active" required>
+                        <mat-option [value]="true">Yes</mat-option>
+                        <mat-option [value]="false">No</mat-option>
+                    </mat-select>
+                </mat-form-field>
+
+                <div class="text-right">
+                    <button mat-raised-button color="primary" class="mr-4" *ngIf="!isInEditMode">Add User</button>
+                    <button mat-raised-button color="primary" type="button" class="mr-4" *ngIf="isInEditMode"
+                    (click)="onUserUpdate()"
+                    >Update User</button>
+                </div>
+            </form>
+
+        </mat-card>
+    </div>
+</div>

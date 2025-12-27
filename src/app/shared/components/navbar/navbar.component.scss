@@ -1,0 +1,33 @@
+li{
+    font-weight: bold;
+    a{
+        border-radius: 10px;
+    }
+}
+
+nav{
+    a.navbar-brand{
+        font-style: italic;
+        font-size: 30px;
+        font-weight: 700;
+        color: purple;
+    }
+}
+
+.navbar-light .navbar-nav .active>
+.nav-link, .navbar-light .navbar-nav 
+.nav-link.active, .navbar-light .navbar-nav 
+.nav-link.show, .navbar-light .navbar-nav .show>.nav-link {
+    color: #fff;
+    background-color: #ff4081;
+    animation: borderRadius .4s ease-in-out ;
+}
+
+@keyframes borderRadius {
+    0%{
+        border-radius: 50%;
+    }
+    100%{
+        border-radius: 10px;
+    }
+}
